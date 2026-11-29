@@ -1,5 +1,5 @@
 variable_name,pandas_dtype,variable_type,missing_count,missing_pct,unique_count,description,expected_values
-hotel,object,Kategorikal,0,0.0,2,Jenis hotel: Resort Hotel (H1) atau City Hotel (H2),"{'Resort Hotel', 'City Hote'}"
+hotel,object,Kategorikal,0,0.0,2,Jenis hotel: Resort Hotel (H1) atau City Hotel (H2),"{'Resort Hotel', 'City Hotel'}"
 is_canceled,int64,Biner / Integer,0,0.0,2,"Status pembatalan reservasi (1 = dibatalkan, 0 = tidak dibatalkan)","{0, 1}"
 lead_time,int64,Integer,0,0.0,479,Jumlah hari antara tanggal pemesanan masuk PMS dan tanggal kedatangan,>= 0
 arrival_date_year,int64,Integer,0,0.0,3,Tahun tanggal kedatangan tamu,"{2015, 2016, 2017}"
