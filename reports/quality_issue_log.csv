@@ -1,9 +1,16 @@
 issue_id,category,variable,evidence,error_vs_valid,proposed_treatment,final_decision
-DQ-01,Missing Values,company,"112,593 baris kosong (94.31%)",Kosong karena mayoritas bukan reservasi korporasi,Bandingkan drop kolom vs label 'No Company' di Task C1,Evaluasi di Task C1
-DQ-02,Missing Values,agent,"16,340 baris kosong (13.69%)",Kosong saat pemesanan tidak melalui agen perjalanan,Imputasi kategori 'No Agent' atau indikator saluran,Evaluasi di Task C1
-DQ-03,Missing Values,"country, children",country kosong 488 baris; children kosong 4 baris,Data hilang sebagian kecil (<= 0.41%),Imputasi modus/Unknown untuk country; 0/median untuk children,Evaluasi di Task C1
-DQ-04,Duplicates,all_columns,"31,994 baris duplikat persis (26.80%)",Perlu dibedakan antara duplikat input dan reservasi berulang sah,Uji penghapusan duplikat & analisis sensitivitas di Task C2/C5,Evaluasi di Task C2 & C5
-DQ-05,Invalid Values,adr,"1 baris adr < 0 (min=-6.38) dan 1,959 baris adr == 0",adr < 0 tidak valid; adr == 0 perlu dicek (promosi/komplementer),Tangani adr < 0 dan analisis terpisah adr == 0 di Task C2,Evaluasi di Task C2
-DQ-06,Invalid / Consistency,"adults, children, babies, stays_*",180 baris tamu = 0; 715 baris malam menginap = 0,Tidak wajar untuk reservasi menginap aktif/pendapatan,Terapkan aturan validitas di Task C2 & Task D,Evaluasi di Task C2 & D
-DQ-07,Data Types & Categories,"reservation_status_date, meal, market_segment",reservation_status_date bertipe object; ada label 'Undefined' pada beberapa kolom kategori,Perlu konversi tipe tanggal & standarisasi kategori,Konversi ke datetime dan seragamkan label di Task C2/C3,Evaluasi di Task C2/C3
-DQ-08,Outliers,"lead_time, adr, stays_*","Outlier IQR terdeteksi (adr max=5400.0, lead_time max=737)","Sebagian valid secara bisnis, sebagian ekstrem perlu dicek",Gunakan transformasi/winsorizing & cek sensitivitas di Task C3/C5,Evaluasi di Task C3/C5
+DQ-01,Missing values,company,"112,593 kosong",Kemungkinan tidak berlaku (belum terbukti),Drop kolom vs indikator ada/tidak,Pertahankan baris; buat has_company; ID kosong tidak diimputasi dengan angka
+DQ-02,Missing values,agent,"16,340 kosong",Kemungkinan tidak berlaku (belum terbukti),Kategori 'No/Unknown Agent' vs modus,Isi 'No/Unknown Agent' dan ubah ID menjadi kategori
+DQ-03,Missing values,country,488 kosong,Informasi tidak tercatat,Bandingkan 'Unknown' vs modus per hotel,Isi 'Unknown' agar tidak menambah bias ke negara modus
+DQ-04,Missing values,children,4 kosong,Informasi tidak tercatat,Bandingkan 0 vs median,Isi 0 (median = 0) dan beri penanda imputasi
+DQ-05,Duplicates,semua kolom,"31,994 duplikat persis",Tidak dapat dipastikan karena tanpa ID,Sensitivitas: simpan vs hapus,"Simpan di data utama, beri flag; bandingkan hasil tanpa duplikat (C5)"
+DQ-06,Invalid values,adr,"1 baris adr < 0; 1,959 baris adr = 0",adr < 0 melanggar domain; adr = 0 bisa valid,Set NaN / hapus; flag adr = 0,adr < 0 dijadikan NaN; adr = 0 disimpan dengan flag
+DQ-07,Invalid values,jumlah tamu,180 baris total tamu = 0,Tidak valid untuk reservasi menginap,Hapus dari data analisis,Keluarkan dari data processed; raw tetap utuh
+DQ-08,Invalid values,stays_*,715 baris total malam = 0,Mencurigakan; bisa day use,Hapus vs flag,Flag; keluarkan hanya dari analisis lama menginap dan ADR
+DQ-09,Inconsistent categories,country,"CN 1,279 baris; CHN 999 baris",Kesalahan standar kode,Petakan CN ke CHN,Petakan CN ke CHN
+DQ-10,Inconsistent format,kolom teks H1/H2,12 pasangan file-kolom berisi spasi tambahan / string NULL,Kesalahan format,Strip; NULL menjadi NaN,Pakai hotels.csv sebagai data utama; strip + NULL menjadi NaN saat cek H1/H2
+DQ-11,Inconsistent categories,"meal, market_segment, distribution_channel","Undefined: {'meal': 1169, 'market_segment': 2, 'distribution_channel': 5}",Meal: Undefined setara SC menurut kamus sumber; lainnya tidak diketahui,Standarisasi,meal Undefined menjadi SC; Undefined lain menjadi Unknown
+DQ-12,Incorrect data types,"tanggal, children, agent, company",Tanggal bertipe string; children dan ID bertipe float,Masalah tipe,"datetime, integer, kategori",Konversi sesuai tipe; buat arrival_date
+DQ-13,Structural inconsistency,status dan tanggal,27 Check-Out tidak sesuai lama menginap; 1 No-Show sebelum kedatangan,Mencurigakan; penyebab belum diketahui,Flag vs hapus,Simpan dengan flag
+DQ-14,Outliers,adr,"maks 5,400; p99 252.00",5400 sangat mungkin salah input (belum terbukti); outlier lain bisa tarif sah,Sensitivitas mean/median,Nilai 5400 dijadikan NaN; outlier lain disimpan
+DQ-15,Outliers,"lead_time, stays_*, variabel zero-inflated",lead_time maks 737,Mungkin valid (pesan jauh hari / menginap lama),Pakai median atau binning,Disimpan; gunakan median/binning saat EDA
