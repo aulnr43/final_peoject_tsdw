@@ -1,0 +1,19 @@
+dq_id,aksi,baris_terdampak
+DQ-01,tambah has_company; ID kosong tetap kosong,112593
+DQ-02,agent kosong -> No/Unknown Agent; ID menjadi kategori,16340
+DQ-03,country kosong -> Unknown,488
+DQ-04,children kosong -> 0 + penanda,4
+DQ-05,"duplikat persis (salinan ke-2 dst) ditandai, tidak dihapus",31994
+DQ-06,"adr < 0 -> NaN (nilai dikosongkan, baris dipertahankan)",1
+DQ-06,adr = 0 ditandai (adr_zero),1810
+DQ-07,total tamu = 0 dikeluarkan dari data processed,180
+DQ-08,total malam = 0 ditandai (zero_nights),645
+DQ-09,CN -> CHN (kode 3 huruf),1279
+DQ-10,str.strip() pada kolom teks hotels.csv (masalah spasi hanya ada di H1/H2),0
+DQ-11,meal Undefined -> SC (readme),1169
+DQ-11,market_segment Undefined -> Unknown,2
+DQ-11,distribution_channel Undefined -> Unknown,5
+DQ-12,tanggal -> datetime; kolom kode -> category,119210
+DQ-13,status vs tanggal tidak sesuai ditandai,27
+DQ-14,adr > 1000 ditandai (adr_gt_1000),1
+DQ-15,"outlier lead_time, stays_*, variabel zero-inflated: tidak diubah",0
