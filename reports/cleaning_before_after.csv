@@ -1,7 +1,7 @@
 ,sebelum,sesudah
 jumlah baris,119390,119210
 agent kosong,16340,0
-company kosong,112593,112442
+"company kosong (not applicable, ditandai has_company)",112593,112442
 country kosong,488,0
 children kosong,4,0
 adr kosong,0,1
@@ -9,5 +9,5 @@ adr negatif,1,0
 total tamu = 0,180,0
 kode negara CN,1279,0
 label Undefined,1176,0
-"duplikat persis (32 kolom asal, dari data mentah)",31994,31980
-total malam = 0,715,645
+duplikat persis ditandai (tidak dihapus),31994,31980
+total malam = 0 (ditandai zero_nights),715,645
