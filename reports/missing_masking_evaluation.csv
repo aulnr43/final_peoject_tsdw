@@ -1,0 +1,4 @@
+metode,accuracy,macro_f1,tvd_distribusi,selisih_cramers_v
+S3 modus global,0.0341,0.0003,0.9659,-0.2682
+S4 modus per kelompok,0.6562,0.0502,0.3223,0.0106
+S5 undian per kelompok,0.5423,0.0555,0.0501,-0.002
