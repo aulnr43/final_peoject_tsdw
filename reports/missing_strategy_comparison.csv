@@ -1,0 +1,7 @@
+strategi,baris_dipakai,persen_dipertahankan,pergeseran_segmen_maks_pp,tingkat_batal_persen,adr_median,adr_rata2,n_id_agen_karangan,share_agen_9_persen
+Data mentah (referensi),119390,100.0,0.0,37.04,94.59,101.83,0,26.77
+S1 complete-case,103050,86.31,7.16,39.0,96.3,104.62,0,31.02
+S2 konstanta No/Unknown Agent,119390,100.0,0.0,37.04,94.59,101.83,0,26.77
+S3 modus global,119390,100.0,0.0,37.04,94.59,101.83,16340,40.46
+S4 modus per kelompok,119390,100.0,0.0,37.04,94.59,101.83,16340,27.07
+S5 undian per kelompok,119390,100.0,0.0,37.04,94.59,101.83,16340,26.96
