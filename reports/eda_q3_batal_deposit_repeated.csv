@@ -1,0 +1,7 @@
+deposit_type,is_repeated_guest,n_pesanan,tingkat_batal_pct
+No Deposit,0,100774,28.95
+No Deposit,1,3687,13.29
+Non Refund,0,14523,99.39
+Non Refund,1,64,93.75
+Refundable,0,158,22.78
+Refundable,1,4,0.0
