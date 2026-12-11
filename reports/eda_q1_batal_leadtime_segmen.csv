@@ -1,0 +1,64 @@
+hotel,kelompok_lead_time,market_segment,n_pesanan,tingkat_batal_pct,n_kecil_lt30
+City Hotel,0-7 hari,Unknown,2,100.0,True
+City Hotel,0-7 hari,Aviation,189,20.63,False
+City Hotel,0-7 hari,Groups,379,19.26,False
+City Hotel,0-7 hari,Offline TA/TO,1145,16.42,False
+City Hotel,0-7 hari,Online TA,4934,11.69,False
+City Hotel,0-7 hari,Direct,2278,10.89,False
+City Hotel,0-7 hari,Complementary,395,10.13,False
+City Hotel,0-7 hari,Corporate,1381,9.92,False
+City Hotel,8-30 hari,Groups,1026,39.57,False
+City Hotel,8-30 hari,Online TA,7675,34.45,False
+City Hotel,8-30 hari,Aviation,46,28.26,False
+City Hotel,8-30 hari,Offline TA/TO,1666,25.09,False
+City Hotel,8-30 hari,Direct,1199,20.85,False
+City Hotel,8-30 hari,Corporate,847,16.41,False
+City Hotel,8-30 hari,Complementary,82,12.2,False
+City Hotel,31-90 hari,Groups,2982,55.1,False
+City Hotel,31-90 hari,Corporate,486,40.33,False
+City Hotel,31-90 hari,Online TA,11763,39.69,False
+City Hotel,31-90 hari,Offline TA/TO,4280,35.33,False
+City Hotel,31-90 hari,Direct,1227,22.33,False
+City Hotel,31-90 hari,Complementary,38,15.79,False
+City Hotel,91-180 hari,Groups,3081,69.04,False
+City Hotel,91-180 hari,Corporate,231,62.77,False
+City Hotel,91-180 hari,Offline TA/TO,4466,49.75,False
+City Hotel,91-180 hari,Online TA,9415,43.08,False
+City Hotel,91-180 hari,Direct,1004,19.32,False
+City Hotel,91-180 hari,Complementary,9,0.0,True
+City Hotel,> 180 hari,Groups,6491,82.75,False
+City Hotel,> 180 hari,Corporate,32,71.88,False
+City Hotel,> 180 hari,Offline TA/TO,5155,54.82,False
+City Hotel,> 180 hari,Online TA,4892,51.94,False
+City Hotel,> 180 hari,Direct,364,24.73,False
+City Hotel,> 180 hari,Complementary,3,0.0,True
+Resort Hotel,0-7 hari,Groups,292,14.04,False
+Resort Hotel,0-7 hari,Complementary,100,10.0,False
+Resort Hotel,0-7 hari,Corporate,1354,7.46,False
+Resort Hotel,0-7 hari,Online TA,3363,6.39,False
+Resort Hotel,0-7 hari,Direct,2966,5.77,False
+Resort Hotel,0-7 hari,Offline TA/TO,857,5.02,False
+Resort Hotel,8-30 hari,Online TA,3248,26.32,False
+Resort Hotel,8-30 hari,Groups,530,24.34,False
+Resort Hotel,8-30 hari,Corporate,513,18.91,False
+Resort Hotel,8-30 hari,Direct,1099,17.93,False
+Resort Hotel,8-30 hari,Complementary,63,17.46,False
+Resort Hotel,8-30 hari,Offline TA/TO,951,11.99,False
+Resort Hotel,31-90 hari,Groups,964,43.88,False
+Resort Hotel,31-90 hari,Online TA,4687,39.56,False
+Resort Hotel,31-90 hari,Corporate,391,37.85,False
+Resort Hotel,31-90 hari,Complementary,28,28.57,True
+Resort Hotel,31-90 hari,Direct,1142,19.0,False
+Resort Hotel,31-90 hari,Offline TA/TO,1541,12.39,False
+Resort Hotel,91-180 hari,Groups,1464,52.46,False
+Resort Hotel,91-180 hari,Online TA,3828,48.3,False
+Resort Hotel,91-180 hari,Complementary,9,44.44,True
+Resort Hotel,91-180 hari,Direct,811,19.48,False
+Resort Hotel,91-180 hari,Corporate,32,15.62,False
+Resort Hotel,91-180 hari,Offline TA/TO,2070,14.06,False
+Resort Hotel,> 180 hari,Online TA,2603,56.67,False
+Resort Hotel,> 180 hari,Groups,2582,43.11,False
+Resort Hotel,> 180 hari,Direct,492,27.44,False
+Resort Hotel,> 180 hari,Offline TA/TO,2051,24.23,False
+Resort Hotel,> 180 hari,Complementary,1,0.0,True
+Resort Hotel,> 180 hari,Corporate,15,0.0,True
