@@ -1,0 +1,5 @@
+,Sebelum preprocessing,Sesudah preprocessing,Perubahan (poin %)
+Completeness (%),96.61,97.05,0.44
+Uniqueness (%),73.2,73.17,-0.03
+Validity (%),98.78,100.0,1.22
+Consistency (%),99.98,99.98,0.0
