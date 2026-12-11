@@ -1,0 +1,14 @@
+,Sebelum preprocessing,Sesudah preprocessing,Perubahan,Persentase Sebelum (%),Persentase Sesudah (%)
+Jumlah baris,119390,119210,-180,100.0,100.0
+Agent kosong,16340,0,-16340,13.69,0.0
+Company kosong,112593,112442,-151,94.31,94.32
+Country kosong,488,0,-488,0.41,0.0
+Children kosong,4,0,-4,0.0,0.0
+ADR negatif,1,0,-1,0.0,0.0
+Pemesanan tanpa tamu,180,0,-180,0.15,0.0
+Kode negara CN,1279,0,-1279,1.07,0.0
+Meal Undefined,1169,0,-1169,0.98,0.0
+Market segment Undefined,2,0,-2,0.0,0.0
+Distribution channel Undefined,5,0,-5,0.0,0.0
+Total malam = 0,715,645,-70,0.6,0.54
+ADR di atas 1000,1,1,0,0.0,0.0
