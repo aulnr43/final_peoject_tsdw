@@ -1,0 +1,11 @@
+validation,status,details
+Required columns,PASS,Semua kolom wajib tersedia
+Date data types,PASS,Kolom tanggal bertipe datetime dan tidak memiliki NaT
+Missing value treatment,PASS,"Tidak ada missing value pada agent, country, dan children"
+Numeric domain constraints,PASS,Nilai numerik memenuhi batas yang ditentukan. ADR negatif sudah ditangani sesuai preprocessing Task C.
+Categorical and binary values,PASS,Semua nilai kategori sesuai domain
+Zero guests,PASS,Tidak ditemukan pemesanan tanpa tamu
+Derived variables consistency,PASS,Semua variabel turunan konsisten
+Quality flags consistency,PASS,Semua quality flags sesuai kondisi data
+Duplicate flag,PASS,Flag hanya berisi 0/1. Baris yang ditandai duplikat: 31980
+Row structure,PASS,Jumlah baris berkurang sesuai aturan: 180
