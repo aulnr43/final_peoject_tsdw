@@ -1,0 +1,25 @@
+hotel,bulan_nama,total_tidak_batal,n_tahun_unik,median_adr_tidak_batal,rata2_tidak_batal_per_tahun
+City Hotel,January,2233,2,80.0,1116.5
+City Hotel,February,3024,2,81.0,1512.0
+City Hotel,March,4027,2,88.0,2013.5
+City Hotel,April,4000,2,105.3,2000.0
+City Hotel,May,4532,2,118.5,2266.0
+City Hotel,June,4348,2,115.0,2174.0
+City Hotel,July,4753,3,112.0,1584.3
+City Hotel,August,5352,3,112.67,1784.0
+City Hotel,September,4269,2,109.0,2134.5
+City Hotel,October,4286,2,100.0,2143.0
+City Hotel,November,2649,2,79.2,1324.5
+City Hotel,December,2360,2,82.44,1180.0
+Resort Hotel,January,1835,2,46.0,917.5
+Resort Hotel,February,2288,2,50.0,1144.0
+Resort Hotel,March,2542,2,55.0,1271.0
+Resort Hotel,April,2530,2,74.45,1265.0
+Resort Hotel,May,2497,2,72.0,1248.5
+Resort Hotel,June,2011,2,100.8,1005.5
+Resort Hotel,July,3097,3,146.95,1032.3
+Resort Hotel,August,3223,3,180.0,1074.3
+Resort Hotel,September,2094,2,87.93,1047.0
+Resort Hotel,October,2533,2,58.0,1266.5
+Resort Hotel,November,1943,2,46.4,971.5
+Resort Hotel,December,1962,2,55.8,981.0
