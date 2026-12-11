@@ -1,0 +1,9 @@
+Component,Location,Description
+Original dataset,data/raw/hotels.csv,Dataset asli yang digunakan
+Preprocessing output,data/processed/hotels_processed.csv.gz,Dataset hasil preprocessing Task C
+Validation module,src/validation.py,File berisi fungsi-fungsi validasi
+Validation results,reports/validation_results.csv,Hasil pemeriksaan dalam bentuk PASS/FAIL
+Quality comparison,reports/quality_comparison.csv,Perbandingan kualitas data sebelum dan sesudah preprocessing
+Duplicate comparison,reports/duplicate_comparison.csv,Perbandingan jumlah baris duplikat
+Dependencies,requirements.txt,Daftar library dan versinya
+Python version,3.13.18,Versi Python yang digunakan
