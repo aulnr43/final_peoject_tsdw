@@ -1,0 +1,4 @@
+File,Path,Status
+Original dataset,data/raw/hotels.csv,PASS
+Processed dataset,data/processed/hotels_processed.csv.gz,PASS
+Validation module,src/validation.py,PASS
