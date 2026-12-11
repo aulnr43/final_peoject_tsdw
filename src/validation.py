@@ -120,6 +120,7 @@ def validate_missing_treatment(data):
         else f"Missing value ditemukan: {failed.to_dict()}"
     )
 
+
 # 4. Memastikan nilai numerik sesuai dengan batas yang ditentukan
 
 def validate_numeric_domains(data, original_data=None):
@@ -192,12 +193,6 @@ def validate_numeric_domains(data, original_data=None):
                 f"Expected: {expected_missing}, "
                 f"Actual: {actual_missing}"
             )
-    if "country" in data.columns and (data["country"] == "CN").any():
-        failed["country_CN"] = int((data["country"] == "CN").sum())
-
-    for col in ["meal", "market_segment", "distribution_channel"]:
-        if col in data.columns and (data[col] == "Undefined").any():
-            failed[f"{col}_Undefined"] = int((data[col] == "Undefined").sum())
 
     passed = len(failed) == 0
 
@@ -233,6 +228,13 @@ def validate_categorical_values(data):
 
         if invalid.any():
             failed[col] = int(invalid.sum())
+
+    if "country" in data.columns and (data["country"] == "CN").any():
+        failed["country_CN"] = int((data["country"] == "CN").sum())
+
+    for col in ["meal", "market_segment", "distribution_channel"]:
+        if col in data.columns and (data[col] == "Undefined").any():
+            failed[f"{col}_Undefined"] = int((data[col] == "Undefined").sum())
 
     passed = len(failed) == 0
 
