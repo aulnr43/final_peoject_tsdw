@@ -1,5 +1,5 @@
-indikator,nilai_persen,rumus,catatan
-Completeness,96.61,1 - (sel kosong / total sel),"129,425 sel kosong dari 3,820,480 sel (tertinggi di company 94,31% dan agent 13,69%)"
-Uniqueness,73.2,1 - (duplikat persis / total baris),"31,994 duplikat persis dari 119,390 baris"
-Validity,98.78,1 - (baris melanggar aturan domain / total baris),"1,460 baris melanggar aturan tamu/ADR >= 0/ISO country"
-Consistency,99.98,1 - (baris tidak konsisten / total baris),28 baris tidak konsisten (status vs is_canceled dan tanggal)
+indikator,nilai_persen,rumus,keterangan
+Completeness,96.61,1 - (sel kosong / total sel),"Terdapat 129,425 sel kosong dari 3,820,480 sel (tertinggi di company 94,31% dan agent 13,69%)."
+Uniqueness,73.2,1 - (duplikat persis / total baris),"Terdapat 31,994 baris duplikat persis dari 119,390 baris (perlu dicek apakah duplikat input atau reservasi berulang)."
+Validity,98.78,1 - (baris melanggar aturan domain / total baris),"Terdapat 1,460 baris tidak valid (gabungan tamu=0, adr<0, atau kode negara CN di luar ISO alpha-3)."
+Consistency,99.98,1 - (baris tidak konsisten / total baris),Terdapat 28 baris tidak konsisten (status vs is_canceled dan status vs tanggal).
